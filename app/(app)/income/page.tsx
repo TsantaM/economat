@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 
-import { TransactionEntries } from "@/components/transactions/transaction-entries";
-import { TransactionForm } from "@/components/transactions/transaction-form";
+import { TransactionsView } from "@/components/transactions/transactions-view";
 import {
   fakeRatesToEur,
   formatMoney,
@@ -50,11 +49,10 @@ export default async function IncomePage() {
         </p>
       </header>
 
-      <TransactionForm type="income" currency={displayCurrency} />
-      <TransactionEntries
+      <TransactionsView
         type="income"
-        transactions={entries}
         displayCurrency={displayCurrency}
+        transactions={entries}
       />
     </main>
   );

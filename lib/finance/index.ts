@@ -48,6 +48,18 @@ export {
   getCategoriesForType,
 } from "./categories";
 
+export {
+  applyTransactionFilters,
+  buildDailyChartSeries,
+  filterTransactions,
+  resolveChartBounds,
+  resolvePeriodBounds,
+  type DailyChartPoint,
+  type PeriodFilter,
+  type PeriodPreset,
+  type TypeFilter,
+} from "./filters";
+
 export { formatMoney, formatSignedMoney, formatTransactionDate } from "./format";
 
 export { fakeRatesToEur, type ExchangeRates } from "./rates";
