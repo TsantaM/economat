@@ -6,8 +6,8 @@ import { auth } from "@/app/lib/auth";
 import { LoginForm } from "@/components/auth/login-form";
 
 export const metadata: Metadata = {
-  title: "Connexion | Economat",
-  description: "Connectez-vous à Economat avec votre compte Google.",
+  title: "Sign in | Economat",
+  description: "Sign in to Economat with your Google account.",
 };
 
 export default async function LoginPage() {
@@ -16,14 +16,14 @@ export default async function LoginPage() {
   });
 
   if (session) {
-    redirect("/");
+    redirect("/dashboard");
   }
 
   return (
     <main className="relative flex flex-1 items-center justify-center px-4 py-12">
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,oklch(0.96_0.02_70)_0%,transparent_55%),radial-gradient(ellipse_at_bottom,oklch(0.97_0.01_40)_0%,transparent_50%)]"
+        className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,oklch(0.96_0.02_70)_0%,transparent_55%),radial-gradient(ellipse_at_bottom,oklch(0.97_0.01_40)_0%,transparent_50%)] dark:bg-[radial-gradient(ellipse_at_top,oklch(0.28_0.03_50)_0%,transparent_55%),radial-gradient(ellipse_at_bottom,oklch(0.22_0.02_40)_0%,transparent_50%)]"
       />
       <LoginForm />
     </main>

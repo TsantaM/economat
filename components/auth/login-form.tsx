@@ -17,18 +17,18 @@ export function LoginForm() {
           Economat
         </CardTitle>
         <CardDescription>
-          Connectez-vous pour accéder à votre espace.
+          Sign in to access your workspace.
         </CardDescription>
       </CardHeader>
 
       <CardContent className="flex flex-col gap-4">
         <Separator />
-        <GoogleSignInButton callbackURL="/" />
+        <GoogleSignInButton callbackURL="/dashboard" />
       </CardContent>
 
       <CardFooter className="justify-center">
         <p className="text-center text-xs text-muted-foreground">
-          En continuant, vous acceptez les conditions d&apos;utilisation.
+          By continuing, you agree to the terms of use.
         </p>
       </CardFooter>
     </Card>

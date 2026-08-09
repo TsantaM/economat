@@ -16,7 +16,7 @@ export function SignOutButton() {
     await authClient.signOut({
       fetchOptions: {
         onSuccess: () => {
-          router.push("/login");
+          router.push("/");
           router.refresh();
         },
         onError: () => {
@@ -36,7 +36,7 @@ export function SignOutButton() {
       {isLoading ? (
         <Loader2Icon className="animate-spin" data-icon="inline-start" />
       ) : null}
-      Se déconnecter
+      Sign out
     </Button>
   );
 }

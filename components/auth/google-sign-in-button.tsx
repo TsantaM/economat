@@ -39,7 +39,7 @@ type GoogleSignInButtonProps = {
 };
 
 export function GoogleSignInButton({
-  callbackURL = "/",
+  callbackURL = "/dashboard",
 }: GoogleSignInButtonProps) {
   const [isLoading, setIsLoading] = useState(false);
 
@@ -69,7 +69,7 @@ export function GoogleSignInButton({
       ) : (
         <GoogleIcon className="size-4" />
       )}
-      Continuer avec Google
+      Continue with Google
     </Button>
   );
 }

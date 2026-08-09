@@ -1,3 +1,3 @@
 export { account, session, user, verification } from "./auth-schema";
-
-// Ajoute ici les tables métier de l'application.
+export { userPreferences } from "./preferences-schema";
+export { transactions } from "./transactions-schema";
